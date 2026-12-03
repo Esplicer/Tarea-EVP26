@@ -17,6 +17,8 @@ public class CirculoTest {
         Circulo c = new Circulo(1);
         c.setRadio(7);
         assertEquals(7.0, c.getRadio(), 0);
+        c.setRadio(-4);
+        assertEquals(0.0, c.getRadio(), 0);
     }
 
     @Test
