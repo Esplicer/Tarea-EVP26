@@ -16,7 +16,7 @@ public class Cuadrado implements Figura {
     }
 
     public void setLado(int lado) {
-        this.lado = lado;
+        this.lado = Math.max(0, lado);
     }
 
     @Override

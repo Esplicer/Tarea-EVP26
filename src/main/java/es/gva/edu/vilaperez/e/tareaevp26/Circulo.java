@@ -16,7 +16,7 @@ public class Circulo implements Figura {
     }
 
     public void setRadio(double radio) {
-        this.radio = radio;
+        this.radio = Math.max(0, radio);
     }
 
     @Override

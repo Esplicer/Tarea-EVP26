@@ -17,3 +17,4 @@ Autor: Eduardo Vilá Pérez
 9. [PROGRAMADOR] Rama `fix-issue-10` con la corrección (pull request 11).
 10. [MANAGER] Pull request 12 con las pruebas fusionada en `develop`.
 11. [MANAGER] Pull request de `develop` a `main` y lanzamiento de la versión 1.0.0.
+12. [PROGRAMADOR] Rama `hotfix/1.0.1` para la issue 14, fusionada en `main` y en `develop`, y lanzamiento de la versión 1.0.1.

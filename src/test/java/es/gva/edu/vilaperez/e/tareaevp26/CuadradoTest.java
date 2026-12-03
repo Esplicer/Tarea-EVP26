@@ -35,6 +35,8 @@ public class CuadradoTest {
         Cuadrado c = new Cuadrado(3);
         c.setLado(10);
         assertEquals(10, c.getLado());
+        c.setLado(-4);
+        assertEquals(0, c.getLado());
     }
 
     @Test
