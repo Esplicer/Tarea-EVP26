@@ -8,7 +8,7 @@ public class Circulo implements Figura {
     private double radio;
 
     public Circulo(double radio) {
-        this.radio = radio;
+        this.radio = Math.max(0, radio);
     }
 
     public double getRadio() {

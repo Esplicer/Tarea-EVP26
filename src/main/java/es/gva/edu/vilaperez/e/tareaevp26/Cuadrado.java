@@ -8,7 +8,7 @@ public class Cuadrado implements Figura {
     private int lado;
 
     public Cuadrado(int lado) {
-        this.lado = lado;
+        this.lado = Math.max(0, lado);
     }
 
     public int getLado() {

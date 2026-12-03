@@ -9,8 +9,8 @@ public class Triangulo implements Figura {
     private double altura;
 
     public Triangulo(double base, double altura) {
-        this.base = base;
-        this.altura = altura;
+        this.base = Math.max(0, base);
+        this.altura = Math.max(0, altura);
     }
 
     public double getBase() {
